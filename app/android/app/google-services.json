@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "984528965982",
+    "project_id": "verda-v1",
+    "storage_bucket": "verda-v1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984528965982:android:ddc2ee7f1ab6abea7abfcf",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA524Gjn8_HcXwgMRFf4H3rWnnHsLrJrSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
